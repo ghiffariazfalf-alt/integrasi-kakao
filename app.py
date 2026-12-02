@@ -26,7 +26,7 @@ dan wilayah, serta diunduh dalam format CSV.
 
 @st.cache_data(ttl=60)
 def load_data():
-    conn = psycopg2.connect(os.environ["DATABASE_URL"])
+    conn = psycopg2.connect(st.secrets["DATABASE_URL"])
     try:
         df = pd.read_sql_query("""
             SELECT
