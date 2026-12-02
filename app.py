@@ -9,8 +9,20 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🌱 Integrasi Data Agribisnis")
+st.title("🌱 Integrasi Data Kakao")
 st.subheader("Provinsi Sumatera Utara Tahun 2018–2022")
+
+st.markdown("""
+Website ini menyajikan hasil integrasi data agribisnis
+berdasarkan kabupaten/kota di Provinsi Sumatera Utara.
+Data yang ditampilkan mencakup produksi, produktivitas,
+dan luas tanaman selama periode 2018–2022.
+
+Integrasi dilakukan dengan menggabungkan beberapa sumber
+data ke dalam satu basis data sehingga informasi dapat
+ditampilkan secara terstruktur, dicari berdasarkan tahun
+dan wilayah, serta diunduh dalam format CSV.
+""")
 
 @st.cache_data(ttl=60)
 def load_data():
