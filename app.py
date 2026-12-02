@@ -9,6 +9,34 @@ st.set_page_config(
     layout="wide"
 )
 
+st.markdown("""
+<style>
+.stApp {
+    background: white;
+    position: relative;
+}
+
+.stApp::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAlHKgin1DozdStHcf3iNfOAzMuRtgyTn-WTe6weGIYGs1otWdn9eVwrc&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.25;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.stApp > header,
+.stApp > div {
+    position: relative;
+    z-index: 1;
+}
+</style>
+""", unsafe_allow_html=True)
+
 st.title("🍫 Integrasi Data Kakao")
 st.subheader("Provinsi Sumatera Utara Tahun 2018–2022")
 
