@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🌱 Integrasi Data Kakao")
+st.title("🍫 Integrasi Data Kakao")
 st.subheader("Provinsi Sumatera Utara Tahun 2018–2022")
 
 st.markdown("""
