@@ -4,7 +4,7 @@ import pandas as pd
 import psycopg2
 
 st.set_page_config(
-    page_title="Data Agribisnis Sumatera Utara",
+    page_title="Data Integrasi Kakao Sumatera Utara",
     page_icon="🌱",
     layout="wide"
 )
