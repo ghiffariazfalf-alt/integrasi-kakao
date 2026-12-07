@@ -33,7 +33,7 @@ st.markdown("""
     position: fixed;
     inset: 0;
     background-image: url(
-        "https://share.google/IHNwCAn0rQMYnIGJq"
+        "https://www.pexels.com/id-id/pencarian/biji%20kakao/"
     );
     background-size: cover;
     background-position: center;
