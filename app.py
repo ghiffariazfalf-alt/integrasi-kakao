@@ -32,11 +32,13 @@ st.markdown("""
     content: "";
     position: fixed;
     inset: 0;
-    background-image: url("https://www.pexels.com/id-id/pencarian/biji%20kakao/");
+    background-image: url(
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAlHKgin1DozdStHcf3iNfOAzMuRtgyTn-WTe6weGIYGs1otWdn9eVwrc&s=10"
+    );
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    opacity: 0.50;
+    opacity: 0.10;
     z-index: 0;
     pointer-events: none;
 }
