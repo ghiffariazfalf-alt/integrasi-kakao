@@ -32,9 +32,7 @@ st.markdown("""
     content: "";
     position: fixed;
     inset: 0;
-    background-image: url(
-        "https://www.pexels.com/id-id/pencarian/biji%20kakao/"
-    );
+    background-image: url( "https://www.pexels.com/id-id/pencarian/biji%20kakao/" );
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
