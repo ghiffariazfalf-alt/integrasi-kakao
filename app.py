@@ -20,29 +20,20 @@ st.set_page_config(
 
 st.markdown("""
 <style>
-
-/* Background utama */
-.stApp {
-    background: #f4f7f2;
-    position: relative;
-}
-
-/* Background gambar kakao */
 .stApp::before {
     content: "";
     position: fixed;
     inset: 0;
-    background-image: url(
-        "https://share.google/0kxzRVGsupOS9kmcn"
-    );
+    background-image: url("https://share.google/0kxzRVGsupOS9kmcn");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    opacity: 0.18;
+    opacity: 0.10;
     z-index: 0;
     pointer-events: none;
 }
-
+</style>
+""", unsafe_allow_html=True)
 .stApp > header,
 .stApp > div {
     position: relative;
