@@ -33,12 +33,12 @@ st.markdown("""
     position: fixed;
     inset: 0;
     background-image: url(
-        "https://pixabay.com/id/images/search/tanaman%20kakao/"
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAlHKgin1DozdStHcf3iNfOAzMuRtgyTn-WTe6weGIYGs1otWdn9eVwrc&s=10"
     );
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    opacity: 0.10;
+    opacity: 0.18;
     z-index: 0;
     pointer-events: none;
 }
